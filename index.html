@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Regu 8</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+<div class="overlay" onclick="toggleMenu()"></div>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h2>MENU</h2>
+        <a href="index.html" class="active" onclick="toggleMenu()">Home</a>
+        <a href="about.html" onclick="toggleMenu()">About</a>
+        <a href="picture.html" onclick="toggleMenu()">Picture</a>
+    </div>
+
+    <div class="content">
+        <section class="hero">
+            <h1>Website Regu 8</h1>
+            <p>
+                Selamat datang di website Franskaisepo. Website ini dibuat untuk menampilkan 
+                informasi kelompok serta dokumentasi kegiatan.
+            </p>
+            <a href="picture.html" class="btn">Lihat Gallery</a>
+        </section>
+    </div>
+
+</div>
+
+<script>
+function toggleMenu() {
+    document.querySelector(".sidebar").classList.toggle("active");
+    document.querySelector(".overlay").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

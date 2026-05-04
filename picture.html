@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Picture - Regu 8</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+<div class="overlay" onclick="toggleMenu()"></div>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h2>MENU</h2>
+        <a href="index.html" onclick="toggleMenu()">Home</a>
+        <a href="about.html" onclick="toggleMenu()">About</a>
+        <a href="picture.html" class="active" onclick="toggleMenu()">Picture</a>
+    </div>
+
+    <div class="content">
+        <h1>Gallery Regu 8</h1>
+
+        <div class="gallery">
+            <img src="r.png.jpeg">
+            <img src="rr.png.jpeg">
+            <img src="rrr.png.jpeg">
+            <img src="rrrr.png.jpeg">
+            <img src="rrrrr.png.jpeg">
+            <img src="rrrrrr.png">
+            <img src="rrrrrrr.png.jpeg">
+            <img src="r8.png.jpeg">
+        </div>
+        <div id="popup" class="popup">
+    <span onclick="closePopup()">&times;</span>
+    <img id="popup-img">
+</div>
+
+<script>
+function toggleMenu() {
+    document.querySelector(".sidebar").classList.toggle("active");
+    document.querySelector(".overlay").classList.toggle("active");
+}
+
+function openPopup(src) {
+    document.getElementById("popup").style.display = "block";
+    document.getElementById("popup-img").src = src;
+}
+
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+    </div>
+
+</div>
+
+<script>
+function toggleMenu() {
+    document.querySelector(".sidebar").classList.toggle("active");
+    document.querySelector(".overlay").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

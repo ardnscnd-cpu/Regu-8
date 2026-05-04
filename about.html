@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Regu 8</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+<div class="overlay" onclick="toggleMenu()"></div>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>MENU</h2>
+        <a href="index.html" onclick="toggleMenu()">Home</a>
+        <a href="about.html" class="active" onclick="toggleMenu()">About</a>
+        <a href="picture.html" onclick="toggleMenu()">Picture</a>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <h1>Tentang Kami</h1>
+
+        <!-- TENTANG WEBSITE -->
+        <div class="card">
+            <h2>Tentang Website</h2>
+            <p>
+                Website ini dibuat oleh: Muhammad Rizki Fardhan. <br>
+                Website ini dibuat untuk mengabadikan moment yang sangat berharga bagi kita yaitu Observasi Trip.
+            </p>
+        </div>
+
+        <!-- PEMIMPIN & WAKIL -->
+        <div class="card">
+            <h2>Ini</h2>
+            <p><strong>Gurbing:</strong> Pak Zul</p>
+            <p><strong>Serbing:</strong> Kak Jesselyn</p>
+            <p><strong>Ketua Regu:</strong> Farsha</p>
+        </div>
+
+        <!-- ANGGOTA -->
+        <div class="card">
+            <h2>Anggota</h2>
+            <ul>
+                <li>Fardhan</li>
+                <li>Ikhsan</li>
+                <li>Zaki</li>
+                <li>Alfan</li>
+                <li>Desta</li>
+                <li>Mutiara</li>
+                <li>Qaisa</li>
+                <li>Niken</li>
+                <li>Raisya</li>
+            </ul>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function toggleMenu() {
+    document.querySelector(".sidebar").classList.toggle("active");
+    document.querySelector(".overlay").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
